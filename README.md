@@ -1,6 +1,12 @@
-# Ultrasonic parking sensor on ARM Cortex-M
+# Ultrasonic Parking Sensor · ARM Firmware
 
 Firmware for an MKL05Z4-based parking aid. The controller measures the ultrasonic echo interval, displays distance on a 16×2 LCD and uses PWM for proximity feedback.
+
+**Technology stack** · Embedded C, NXP KL05, TPM, PIT, PWM, I²C, LCD1602
+
+## How it works
+
+The sensor sends an ultrasonic pulse and measures the time until its echo returns. The firmware converts that delay into distance. A driver can read the LCD or listen to the speaker as the obstacle gets closer.
 
 ## Follow the measurement
 
